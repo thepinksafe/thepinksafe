@@ -2,8 +2,8 @@
 
 # Hi there, I'm Maria!
 
-![Boise State CORe](https://www.boisestate.edu/online/bachelors-cyber-operations-and-resilience/))
-![Security Focus](https://github.com/thepinksafe)
+![Boise State CORe B.S in Cyber Operations and Resilience ](https://www.boisestate.edu/online/bachelors-cyber-operations-and-resilience/))
+![Security Focus](cybersecurity-portfolio link)
 ![LinkedIn](www.linkedin.com/in/marialovestech)
 
 Behind every screen is a real life, often a young person who doesn't yet know how to recognize danger online. I want to be the person standing in that gap. Using resilience design, threat intelligence, and cybercrime investigation, I build proactive defenses and safer digital environments so platforms can stop harm before it reaches the most vulnerable.
@@ -12,7 +12,7 @@ Behind every screen is a real life, often a young person who doesn't yet know ho
 
 I am a senior candidate in the **Bachelor of Science in Cyber Operations & Resilience (CORe)** program at **Boise State University** (Expected graduation: Summer 2027) | 
 
-My technical approach, is based on my passion about building resilient systems, investigating digital threats, and protecting vulnerable communities online. I think in systems and act in layers. My background bridges 10 years of real-world small business operations with rigorous training across the full cyber operations lifecycle, from secure architecture and offensive testing to digital forensics and risk management. I enjoy tutoring math, exploring the world of cybersecurity, and building on 10 years of experience in e‑commerce, quantitative risk management and small‑business development.
+My technical approach is based on my passion about building resilient systems, investigating digital threats, and protecting vulnerable communities online. I think in systems and act in layers. My background bridges 10 years of real-world small business operations with rigorous training across the full cyber operations lifecycle, from secure architecture and offensive testing to digital forensics and risk management. I enjoy tutoring math, exploring the world of cybersecurity, and building on 10 years of experience in e‑commerce, quantitative risk management and small‑business development.
 
 
 ## What drives my work 🌸
@@ -21,6 +21,7 @@ My technical approach, is based on my passion about building resilient systems, 
 * 🛡️ **Bilingual Security Communicator:** Fully fluent in **English (Native)** and **Spanish (Native)**, enabling cross-cultural threat analysis, OSINT, and stakeholder communication without language barriers.
 * 🛡️ **Systems Thinker & Analytical Mindset:** Leveraging a strong background in small business development and math tutoring to decompose complex attack chains and translate technical risk into executive decision-making.
 * 🛡️ **Structured problem-solving:** As a math tutor, breaking complex concepts into solvable steps is second nature the exact same skill I use to decompose an attack chain or explain technical risk to non-technical stakeholders.
+
 ---
 
   
