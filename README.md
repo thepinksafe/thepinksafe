@@ -107,7 +107,7 @@ My technical approach is based on my passion about building resilient systems, i
   * Cisco CCNA *(Networking Track)*
 
 
-## Featured Projects 🛡️
+## 🛡️ Featured Projects 
 
 - Defensive Security Architecture (CPS 401)
 Designed a full-scale defensive security package for a simulated enterprise, moving from Risk Assessment → Zero Trust Architecture → MITRE ATT&CK Mapping → Security Policy → Asset Management → Stakeholder Education. View Repository
@@ -148,6 +148,8 @@ cybersecurity-portfolio(link)/
 ![Project 2 Screenshot](project_2_screenshot_url)
 
 **[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
+
+---
 
 ## 🛡️ Connect With Me 🌸
 
