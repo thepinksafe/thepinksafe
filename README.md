@@ -12,17 +12,11 @@ Behind every screen is a real life, often a young person who doesn't yet know ho
 
 ## What drives my work:
 
-🌸 Protecting the most vulnerable: I am building a career focused on online child safety and cybercrime investigation—understanding how predators, exploiters, and threat actors operate so I can detect, disrupt, and prevent harm.
-🌸 Resilience by design: I don't just build systems that work; I design systems that recover. Resilience isn't an afterthought or a feature—it is the architecture.
-🌸 Bilingual, cross-cultural security: Threats don't respect language barriers, and neither should defense. I build practical, accessible security solutions in English (Native) and Spanish (Native).
-🌸 Real-world risk perspective: Having spent a decade in e-commerce and small business development, I understand how everyday organizations get targeted. I approach security through a practical, budget-aware, and human-centered lens.
-🌸 Structured problem-solving: As a math tutor, breaking complex concepts into solvable steps is second nature—the exact same skill I use to decompose an attack chain or explain technical risk to non-technical stakeholders.
-
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Currently learning: Offensive and defensive cybersecurity concepts
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Working on: My undergraduate in cybersecurity
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Languages: Spanish, English and currently learning programming languages. 
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> How to reach me: mypinksafe@gmail.com
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Fun fact : there is beauty in coding  
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" />  Protecting the most vulnerable: I am building a career focused on online child safety and cybercrime investigation—understanding how predators, exploiters, and threat actors operate so I can detect, disrupt, and prevent harm.
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Resilience by design: I don't just build systems that work; I design systems that recover. Resilience isn't an afterthought or a feature—it is the architecture.
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Bilingual, cross-cultural security: Threats don't respect language barriers, and neither should defense. I build practical, accessible security solutions in English (Native) and Spanish (Native).
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Real-world risk perspective: Having spent a decade in e-commerce and small business development, I understand how everyday organizations get targeted. I approach security through a practical, budget-aware, and human-centered lens.
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Structured problem-solving: As a math tutor, breaking complex concepts into solvable steps is second nature—the exact same skill I use to decompose an attack chain or explain technical risk to non-technical stakeholders.
   
 ## My Skills <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Rabbit.png" alt="Rabbit" width="25" height="25" />
 
@@ -33,8 +27,6 @@ GRC, Risk & Resilience: NIST CSF · MITRE ATT&CK mapping · STRIDE threat modeli
 Intelligence & Engineering: OSINT · SIGINT · Threat modeling · Attack surface analysis · ICS (industrial control systems) security · Secure design principles · Cloud security
 Scripting & Languages: Python (security automation) · Bash · SQL · English (Native) · Spanish (Native)
 Tools & Frameworks: Splunk · Wireshark · Cisco (CCNA-level) · Autopsy · VirtualBox · Nmap · Metasploit · Burp Suite · NIST · MITRE ATT&CK · NICE Framework
-
-*Replace the above skill badges with your own skills and expertise. To create more badges, use [checkout this repo](https://github.com/alexandresanlim/Badges4-README.md-Profile).*
 
 ## Featured Projects <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Rabbit.png" alt="Rabbit" width="25" height="25" />
 
