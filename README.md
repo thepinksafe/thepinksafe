@@ -23,7 +23,6 @@ My technical approach is based on my passion about building resilient systems, i
 * 🛡️ **Structured problem-solving:** As a math tutor, breaking complex concepts into solvable steps is second nature the exact same skill I use to decompose an attack chain or explain technical risk to non-technical stakeholders.
 
 ---
-
   
 ## Technical Skills and Frameworks 🛡️
 
@@ -55,45 +54,86 @@ My technical approach is based on my passion about building resilient systems, i
 ---
 ## 🛡️ Featured Portfolio Projects 
 
-### 🛡️ [Defensive Security Architecture & Policy Package (CPS 401)]([link)
-* **Overview:** Designed an end-to-end enterprise defensive security package for a simulated critical infrastructure organization.
-* **Key Deliverables:** Conducted baseline risk assessments, implemented **Zero Trust Network Architecture**, mapped threat vectors to **MITRE ATT&CK**, authored skeleton Security Policies, established asset management controls, and crafted stakeholder security awareness materials.
-* **Tech & Frameworks:** NIST CSF, Zero Trust Principles, MITRE ATT&CK, Network Monitoring, Security Policy Design.
-
 ---
 
-### 🛡️ [Digital Forensics Breach Investigation (CPS 403)]([link)
-* **Overview:** Executed a comprehensive simulated breach investigation following strict enterprise forensic standards.
-* **Key Deliverables:** Collected and analyzed digital evidence using enterprise tools (**Autopsy**), maintained cryptographic chain-of-custody documentation following **NIST SP 800-86**, performed log correlation, and delivered executive-level findings with remediation strategies.
-* **Tech & Frameworks:** Autopsy, NIST SP 800-86, Memory/Disk Forensics, Evidence Collection, Forensic Reporting.
+### 🛡️ Active & In-Progress Courses
 
----
-
-### 🛡️ [Offensive Security Penetration Test (CPS 402)]([link)
-* **Overview:** Conducted a structured penetration test and vulnerability assessment against a target lab network.
-* **Key Deliverables:** Performed network reconnaissance with **Nmap**, identified web application vulnerabilities via **Burp Suite**, executed controlled exploitation with **Metasploit**, captured traffic with **Wireshark**, and authored a professional findings report with prioritized remediation guidance.
-* **Tech & Frameworks:** Nmap, Metasploit, Burp Suite, Wireshark, Vulnerability Assessment, Technical Reporting.
-
----
-
-### 🛡️ [Enterprise Information Assurance Plan (CPS 301)]([link)
-* **Overview:** Authored a complete information assurance strategy for a mid-sized organization.
-* **Key Deliverables:** Conducted risk identification and asset valuation, mapped organizational security controls across the 5 core functions of the **NIST Cybersecurity Framework (NIST CSF)**, applied **NIST RMF** lifecycle stages, and created non-technical executive communication briefs.
-* **Tech & Frameworks:** NIST CSF, NIST RMF, NICE Framework, Enterprise Risk Management.
-
----
-
-### 🛡️ [Real-World Cyber Capstone Engagement (CORE 405 / CORE 480)]([link)
+#### 🏛️ [CORE 480 — Real-World Cyber Capstone Engagement]([suspicious link removed]) `[IN PROGRESS]`
 * **Overview:** Culminating service-learning cybersecurity project delivered for a sponsoring Idaho public sector / non-profit organization.
-* **Key Deliverables:** Developed full project management plans (WBS, risk register, communication schedule in CORE 405), executed pro-bono security evaluations (risk assessments, vulnerability scans), held sponsor progress demos, and delivered an actionable security improvement roadmap.
-* **Tech & Frameworks:** Project Management, Vulnerability Scanning, Risk Assessment, Sponsor Demos, Compliance & Ethics.
+* **Key Deliverables:** Conducting pro-bono security evaluations (risk assessments, vulnerability scans), holding sponsor progress demos, and delivering an actionable security improvement roadmap.
+* **Tech & Frameworks:** Vulnerability Scanning, Risk Assessment, Sponsor Demos, Compliance & Ethics.
+
+#### 📋 [CORE 405 — Cyber Project Management & Design]([suspicious link removed]) `[IN PROGRESS]`
+* **Overview:** Prerequisite design and project management phase feeding directly into the CORE 480 Capstone.
+* **Key Deliverables:** Authored complete project management plans (WBS, Gantt scheduling, risk registers, communication matrix), compliance strategies, and technical design documents.
+* **Tech & Frameworks:** Project Management, WBS, Risk Registers, Cyberlaw & Governance, Stakeholder Communication.
+
+#### 🛡️ [CORE 404 — Cyber Operations & Resilience Frameworks]([suspicious link removed]) `[IN PROGRESS]`
+* **Overview:** Hands-on operational practices for maintaining continuous security posture and infrastructure resilience.
+* **Key Deliverables:** Incident response playbooks, operational monitoring workflows, logging/alerting controls, and resilience metrics evaluation.
+* **Tech & Frameworks:** Continuous Monitoring, Incident Response, Resilience Frameworks, Operational Security.
+
+#### 🔒 [CPS 412 / CPS 312 — Essentials for IT Cybersecurity Practitioners]([suspicious link removed]) `[IN PROGRESS]`
+* **Overview:** Comprehensive cybersecurity concepts, controls, and defense strategies mapped to industry credentials.
+* **Key Deliverables:** Identity and access management (IAM) configurations, security baselining, threat modeling, and preparation for the **CompTIA Security+** certification.
+* **Tech & Frameworks:** CompTIA Security+, IAM, Access Control, Threat Landscape, Defense-in-Depth.
+
+#### 🌐 [CPS 411 — Essentials for IT Network Practitioners]([suspicious link removed]) `[IN PROGRESS]`
+* **Overview:** Core networking concepts, architecture, protocols, and network security operations.
+* **Key Deliverables:** Subnetting, TCP/IP traffic analysis, routing/switching configurations, and preparation for the **CompTIA Network+** / **Cisco CCNA** certifications.
+* **Tech & Frameworks:** CompTIA Network+, CCNA, TCP/IP, Wireshark, Network Architecture.
 
 ---
 
-### 🛡️ [Cyber Systems Thinking Analysis (CORE 400)]([link)
-* **Overview:** Applied holistic systems-thinking frameworks to analyze cyber-physical resilience and non-obvious attack paths.
-* **Key Deliverables:** Mapped interconnectedness across human, procedural, and technical layers; analyzed system feedback loops and lateral failure modes; and designed a multi-layered resilience scheme.
-* **Tech & Frameworks:** Systems Thinking, Lateral Attack Surface Mapping, Resilience Engineering, Governance Analysis.
+### 🛡️ Completed & Core Academic Projects
+
+#### 🛡️ CPS 401 — Defensive Security `[GRADE: A]`
+* **Official Title:** `Defensive Security` *(Spring 2026)*
+* **Overview:** Full defensive security architecture and policy design for simulated enterprise environments.
+* **Key Deliverables:** Baseline risk assessments, **Zero Trust Architecture**, **MITRE ATT&CK** threat mapping, skeleton Security Policies, asset management programs, and security education materials.
+* **Tech & Frameworks:** Zero Trust Principles, NIST CSF, Network Monitoring, Log Analysis.
+
+#### 🛡️ CPS 402 — Offensive Security `[GRADE: A]`
+* **Official Title:** `Offensive Security` *(Spring 2026)*
+* **Overview:** Structured penetration testing, vulnerability exploitation, and red team lab simulation.
+* **Key Deliverables:** Network reconnaissance (**Nmap**), web security testing (**Burp Suite**), exploitation (**Metasploit**), traffic analysis (**Wireshark**), and executive findings report with remediation roadmap.
+* **Tech & Frameworks:** Nmap, Metasploit, Burp Suite, Wireshark, Penetration Testing, Remediation.
+
+#### 🛡️ CORE 463 — Cyber Operations Challenge & Competition `[GRADE: A]`
+* **Official Title:** `Cyber Ops Challenge and Comp` *(Summer 2026)*
+* **Overview:** Hands-on cyber operations, Capture-the-Flag (CTF) challenges, and competitive red/blue team scenarios.
+* **Key Deliverables:** Rapid vulnerability identification, incident response under time constraints, live threat mitigation, and competition write-ups.
+* **Tech & Frameworks:** CTF Operations, Red/Blue Team Tactics, Incident Response, Hands-On Exploitation & Defense.
+
+#### 🛡️ CORE 430 — ICS Cybersecurity `[GRADE: A]`
+* **Official Title:** `ICS Cybersecurity` *(Summer 2026)*
+* **Overview:** Cybersecurity design principles, risk mitigation, and threat modeling for Industrial Control Systems (ICS) and SCADA/OT environments.
+* **Key Deliverables:** Purdue Model network segmentation, ICS threat matrix mapping, cyber-physical risk evaluation, and operational resilience planning.
+* **Tech & Frameworks:** Purdue Model, SCADA/ICS Security, Cyber-Physical Systems, OT Defense.
+
+#### 🛡️ CPS 301 — Info Assurance & Critical Thinking `[GRADE: A]`
+* **Official Title:** `Info Assurance & Crit Thinking` *(Fall 2026)*
+* **Overview:** Enterprise information assurance planning, governance, and risk framework alignment.
+* **Key Deliverables:** Complete Information Assurance Plan, control mapping across the 5 functions of **NIST CSF**, **NIST RMF** lifecycle alignment, and non-technical stakeholder communication.
+* **Tech & Frameworks:** NIST CSF, NIST RMF, Enterprise Risk Management, Policy Analysis.
+
+#### 🛡️ CORE 470 — Cyber Risk Management `[GRADE: A]`
+* **Official Title:** `Cyber Risk Management` *(Fall 2026)*
+* **Overview:** Qualitative and quantitative risk assessment models for complex organizational environments.
+* **Key Deliverables:** Quantitative risk registers using **FAIR** (Factor Analysis of Information Risk), Annual Loss Expectancy (ALE/SLE) calculations, Monte Carlo simulations, and risk treatment strategies.
+* **Tech & Frameworks:** FAIR Methodology, NIST RMF, ISO 27005, Quantitative Risk Assessment.
+
+#### 🛡️ CORE 450 — Cyber Threat Intelligence `[GRADE: A]`
+* **Official Title:** `Cyber Threat Intelligence` *(Fall 2026)*
+* **Overview:** Proactive threat intelligence collection, adversary analysis, and threat hunting workflows.
+* **Key Deliverables:** Adversary TTP mapping via **MITRE ATT&CK**, threat feed integration, OSINT/SIGINT workflow development, and threat hunting playbooks.
+* **Tech & Frameworks:** Threat Intelligence, Threat Hunting, MITRE ATT&CK, OSINT.
+
+#### 🛡️ CORE 400 — Cyber Systems Thinking `[GRADE: A]`
+* **Official Title:** `Cyber Systems Thinking` *(Fall 2026)*
+* **Overview:** Application of systems-thinking frameworks to analyze cyber-physical resilience and non-obvious attack surfaces.
+* **Key Deliverables:** Interconnectedness diagrams across human, process, and tech layers; feedback loop analysis; lateral failure mode identification; and multi-layered resilience scheme design.
+* **Tech & Frameworks:** Systems Thinking, Attack Surface Mapping, Complexity Management, Resilience Design.
 
 ---
 
@@ -135,19 +175,6 @@ cybersecurity-portfolio(link)/
 ├── CORE-400-Systems-Thinking/     <-- Resilience & Systems Interconnectedness Analysis
 ├── CORE-405-480-Cyber-Capstone/    <-- Sponsor Project Management Plan & Deliverables
 └── Executive-Summaries/           <-- One-page PDF summaries for quick review
-
-
-### [Project 1 Title](project_2_link)
-
-![Project 1 Screenshot](project_1_screenshot_url)
-
-**[Project 1 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
-
-### [Project 2 Title](project_2_link)
-
-![Project 2 Screenshot](project_2_screenshot_url)
-
-**[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
 
 ---
 
