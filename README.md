@@ -12,11 +12,11 @@ Behind every screen is a real life, often a young person who doesn't yet know ho
 
 ## What drives my work 🌸
 
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" />  Protecting the most vulnerable: I am building a career focused on online child safety and cybercrime investigation—understanding how predators, exploiters, and threat actors operate so I can detect, disrupt, and prevent harm.
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Resilience by design: I don't just build systems that work; I design systems that recover. Resilience isn't an afterthought or a feature—it is the architecture.
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Bilingual, cross-cultural security: Threats don't respect language barriers, and neither should defense. I build practical, accessible security solutions in English (Native) and Spanish (Native).
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Real-world risk perspective: Having spent a decade in e-commerce and small business development, I understand how everyday organizations get targeted. I approach security through a practical, budget-aware, and human-centered lens.
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Structured problem-solving: As a math tutor, breaking complex concepts into solvable steps is second nature—the exact same skill I use to decompose an attack chain or explain technical risk to non-technical stakeholders.
+- Protecting the most vulnerable: I am building a career focused on online child safety and cybercrime investigation—understanding how predators, exploiters, and threat actors operate so I can detect, disrupt, and prevent harm.
+- Resilience by design: I don't just build systems that work; I design systems that recover. Resilience isn't an afterthought or a feature—it is the architecture.
+- Bilingual, cross-cultural security: Threats don't respect language barriers, and neither should defense. I build practical, accessible security solutions in English (Native) and Spanish (Native).
+- Real-world risk perspective: Having spent a decade in e-commerce and small business development, I understand how everyday organizations get targeted. I approach security through a practical, budget-aware, and human-centered lens.
+- Structured problem-solving: As a math tutor, breaking complex concepts into solvable steps is second nature—the exact same skill I use to decompose an attack chain or explain technical risk to non-technical stakeholders.
 
   
 ## My Skills 🛡️
@@ -35,19 +35,18 @@ Behind every screen is a real life, often a young person who doesn't yet know ho
 
 - **Tools & Frameworks:** Splunk · Wireshark · Cisco (CCNA-level) · Autopsy · VirtualBox · Nmap · Metasploit · Burp Suite · NIST · MITRE ATT&CK · NICE Framework
 
-
 ## Featured Projects 🛡️
 
-🛡️ Defensive Security Architecture (CPS 401)
+- Defensive Security Architecture (CPS 401)
 Designed a full-scale defensive security package for a simulated enterprise, moving from Risk Assessment → Zero Trust Architecture → MITRE ATT&CK Mapping → Security Policy → Asset Management → Stakeholder Education. View Repository
 
-🔍 Digital Forensics Investigation (CPS 403)
+- Digital Forensics Investigation (CPS 403)
 Conducted an end-to-end simulated breach investigation using enterprise forensic tooling. Applied NIST SP 800-86 methodology from evidence acquisition and chain of custody through analysis and executive findings presentation. View Repository
 
-⚔️ Offensive Security Penetration Test (CPS 402)
+- Offensive Security Penetration Test (CPS 402)
 Executed a structured penetration test: Nmap reconnaissance → Metasploit exploitation → Wireshark packet capture → Burp Suite web assessment. Delivered a professional findings report with evidence analysis and prioritized remediation. View Repository
 
-🏫 Real-World Cyber Capstone (CORE 480)
+- Real-World Cyber Capstone (CORE 480)
 Delivered a pro-bono cybersecurity engagement for a sponsoring Idaho organization—conducting a risk assessment, vulnerability scan, and actionable security improvement roadmap. Managed via sponsor meetings, live demos, and formal progress reporting. View Repository
 
 ### [Project 1 Title](project_2_link)
