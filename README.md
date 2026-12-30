@@ -21,19 +21,19 @@ Behind every screen is a real life, often a young person who doesn't yet know ho
   
 ## My Skills <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Rabbit.png" alt="Rabbit" width="25" height="25" />
 
-**Blue Team & Defensive Ops:** SOC monitoring workflows · Network security operations · Log analysis & threat hunting · Windows/Linux hardening · Patch management · Security control implementation · Zero Trust architecture
+-**Blue Team & Defensive Ops:** SOC monitoring workflows · Network security operations · Log analysis & threat hunting · Windows/Linux hardening · Patch management · Security control implementation · Zero Trust architecture
 
-**Forensics & Incident Response:** Digital forensics (Autopsy) · NIST SP 800-86 methodology · Evidence collection & chain of custody · Incident response · Breach investigation & stakeholder reporting
+-**Forensics & Incident Response:** Digital forensics (Autopsy) · NIST SP 800-86 methodology · Evidence collection & chain of custody · Incident response · Breach investigation & stakeholder reporting
 
-**Red Team & Offensive Security:** Penetration testing · Vulnerability exploitation · Attack simulation · Nmap · Metasploit · Burp Suite · Wireshark traffic analysis
+-**Red Team & Offensive Security:** Penetration testing · Vulnerability exploitation · Attack simulation · Nmap · Metasploit · Burp Suite · Wireshark traffic analysis
 
-**GRC, Risk & Resilience:** NIST CSF · MITRE ATT&CK mapping · STRIDE threat modeling · Bayesian & Monte Carlo risk modeling · Regulatory compliance · Cyberlaw · Disaster recovery planning · Formal risk assessment
+-**GRC, Risk & Resilience:** NIST CSF · MITRE ATT&CK mapping · STRIDE threat modeling · Bayesian & Monte Carlo risk modeling · Regulatory compliance · Cyberlaw · Disaster recovery planning · Formal risk assessment
 
-**Intelligence & Engineering:** OSINT · SIGINT · Threat modeling · Attack surface analysis · ICS (industrial control systems) security · Secure design principles · Cloud security
+-**Intelligence & Engineering:** OSINT · SIGINT · Threat modeling · Attack surface analysis · ICS (industrial control systems) security · Secure design principles · Cloud security
 
-**Scripting & Languages:** Python (security automation) · Bash · SQL · English (Native) · Spanish (Native)
+-**Scripting & Languages:** Python (security automation) · Bash · SQL · English (Native) · Spanish (Native)
 
-**Tools & Frameworks:** Splunk · Wireshark · Cisco (CCNA-level) · Autopsy · VirtualBox · Nmap · Metasploit · Burp Suite · NIST · MITRE ATT&CK · NICE Framework
+-**Tools & Frameworks:** Splunk · Wireshark · Cisco (CCNA-level) · Autopsy · VirtualBox · Nmap · Metasploit · Burp Suite · NIST · MITRE ATT&CK · NICE Framework
 
 
 ## Featured Projects <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Rabbit.png" alt="Rabbit" width="25" height="25" />
