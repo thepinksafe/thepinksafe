@@ -1,8 +1,8 @@
 <img width="1106" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/96d529db-ef90-468c-97c8-c43393c5bec5" />
 
-# Hi there, I'm Kita! 🌸
+# Hi there, I'm Maria!
 
-## About Me <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Rabbit.png" alt="Rabbit" width="25" height="25" />
+## About Me 🌸
 
 Current senior student in the Bachelor of Science in Cyber Operations & Resilience at Boise State University (Spring 2027) | Bilingual (English / Spanish) | 10 Years in E-Commerce & Small Business Operations
 
@@ -10,7 +10,7 @@ I’m passionate about building resilient systems, investigating digital threats
 
 Behind every screen is a real life, often a young person who doesn't yet know how to recognize danger online. I want to be the person standing in that gap. Using resilience design, threat intelligence, and cybercrime investigation, I build proactive defenses and safer digital environments so platforms can stop harm before it reaches the most vulnerable. My mission is straightforward: turn technical discipline into a shield for the children who can't protect themselves yet.
 
-## What drives my work:
+## What drives my work 🌸
 
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" />  Protecting the most vulnerable: I am building a career focused on online child safety and cybercrime investigation—understanding how predators, exploiters, and threat actors operate so I can detect, disrupt, and prevent harm.
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Resilience by design: I don't just build systems that work; I design systems that recover. Resilience isn't an afterthought or a feature—it is the architecture.
@@ -19,7 +19,7 @@ Behind every screen is a real life, often a young person who doesn't yet know ho
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Blossom.png" alt="Blossom" width="25" height="25" /> Structured problem-solving: As a math tutor, breaking complex concepts into solvable steps is second nature—the exact same skill I use to decompose an attack chain or explain technical risk to non-technical stakeholders.
 
   
-## My Skills <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Rabbit.png" alt="Rabbit" width="25" height="25" />
+## My Skills 🛡️
 
 - **Blue Team & Defensive Ops:** SOC monitoring workflows · Network security operations · Log analysis & threat hunting · Windows/Linux hardening · Patch management · Security control implementation · Zero Trust architecture
 
@@ -36,7 +36,7 @@ Behind every screen is a real life, often a young person who doesn't yet know ho
 - **Tools & Frameworks:** Splunk · Wireshark · Cisco (CCNA-level) · Autopsy · VirtualBox · Nmap · Metasploit · Burp Suite · NIST · MITRE ATT&CK · NICE Framework
 
 
-## Featured Projects <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Rabbit.png" alt="Rabbit" width="25" height="25" />
+## Featured Projects 🛡️
 
 🛡️ Defensive Security Architecture (CPS 401)
 Designed a full-scale defensive security package for a simulated enterprise, moving from Risk Assessment → Zero Trust Architecture → MITRE ATT&CK Mapping → Security Policy → Asset Management → Stakeholder Education. View Repository
@@ -62,7 +62,7 @@ Delivered a pro-bono cybersecurity engagement for a sponsoring Idaho organizatio
 
 **[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
 
-## Get in Touch <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Rabbit.png" alt="Rabbit" width="25" height="25" />
+## Get in Touch 🌸
 
 - **📧 marialazo@u.boisestate.edu**
 - **🌐 www.linkedin.com/in/marialovestech**
