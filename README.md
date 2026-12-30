@@ -2,7 +2,7 @@
 
 # Hi there, I'm Maria!
 
-![Boise State CORe B.S in Cyber Operations and Resilience ](https://www.boisestate.edu/online/bachelors-cyber-operations-and-resilience/))
+![Boise State CORe ](https://www.boisestate.edu/online/bachelors-cyber-operations-and-resilience/))
 ![Security Focus](cybersecurity-portfolio link)
 ![LinkedIn](www.linkedin.com/in/marialovestech)
 
