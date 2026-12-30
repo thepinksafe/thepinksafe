@@ -3,9 +3,8 @@
 # Hi there, I'm Maria! 👋 🌸
 
 ![Boise State CORe](https://www.boisestate.edu/online/bachelors-cyber-operations-and-resilience/))
-![Bilingual]([suspicious link removed])
-![Security Focus]([suspicious link removed])
-![LinkedIn]([suspicious link removed])
+![Security Focus](https://github.com/thepinksafe)
+![LinkedIn](www.linkedin.com/in/marialovestech)
 
 # Hi there, I'm Maria!
 
@@ -72,5 +71,6 @@ Delivered a pro-bono cybersecurity engagement for a sponsoring Idaho organizatio
 
 - **📧 marialazo@u.boisestate.edu**
 - **🌐 www.linkedin.com/in/marialovestech**
+-  **🌐(https://github.com/thepinksafe)**
 
 
