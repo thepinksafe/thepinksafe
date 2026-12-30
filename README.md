@@ -151,8 +151,8 @@ cybersecurity-portfolio(link)/
 
 ## Connect with me 🌸
 
-- 📧 marialazo@u.boisestate.edu
-- 🌐 www.linkedin.com/in/marialovestech
-- 🌐(https://github.com/thepinksafe)
+📧 marialazo@u.boisestate.edu
+🌐 www.linkedin.com/in/marialovestech
+🌐(https://github.com/[`cybersecurity-portfolio`]([link)
 
 
