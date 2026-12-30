@@ -12,16 +12,16 @@ Behind every screen is a real life, often a young person who doesn't yet know ho
 
 I am a senior candidate in the **Bachelor of Science in Cyber Operations & Resilience (CORe)** program at **Boise State University** (Expected graduation: Summer 2027) | 
 
-My technical approach, is based on my passion about building resilient systems, investigating digital threats, and protecting vulnerable communities online. I think in systems and act in layers. My background bridges 10 years of real-world business operations with rigorous training across the full cyber operations lifecycle, from secure architecture and offensive testing to digital forensics and risk management. I enjoy tutoring math, exploring the world of cybersecurity, and building on 10 years of experience in e‑commerce, quantitative risk management and small‑business development, . I love taking on challenges and learning something new every day, always aiming to become a stronger version of who I was yesterday.
+My technical approach, is based on my passion about building resilient systems, investigating digital threats, and protecting vulnerable communities online. I think in systems and act in layers. My background bridges 10 years of real-world small business operations with rigorous training across the full cyber operations lifecycle, from secure architecture and offensive testing to digital forensics and risk management. I enjoy tutoring math, exploring the world of cybersecurity, and building on 10 years of experience in e‑commerce, quantitative risk management and small‑business development.
 
 
 ## What drives my work 🌸
 
-- Protecting the most vulnerable: I am building a career focused on online child safety and cybercrime investigation—understanding how predators, exploiters, and threat actors operate so I can detect, disrupt, and prevent harm.
-- Resilience by design: I don't just build systems that work; I design systems that recover. Resilience isn't an afterthought or a feature—it is the architecture.
-- Bilingual, cross-cultural security: Threats don't respect language barriers, and neither should defense. I build practical, accessible security solutions in English (Native) and Spanish (Native).
-- Real-world risk perspective: Having spent a decade in e-commerce and small business development, I understand how everyday organizations get targeted. I approach security through a practical, budget-aware, and human-centered lens.
-- Structured problem-solving: As a math tutor, breaking complex concepts into solvable steps is second nature—the exact same skill I use to decompose an attack chain or explain technical risk to non-technical stakeholders.
+* 🛡️ **Mission-Driven Security:** Dedicated to online child safety, cybercrime investigation, and threat actor disruption to detect and prevent exploitation before harm occurs.
+* 🛡️ **Bilingual Security Communicator:** Fully fluent in **English (Native)** and **Spanish (Native)**, enabling cross-cultural threat analysis, OSINT, and stakeholder communication without language barriers.
+* 🛡️ **Systems Thinker & Analytical Mindset:** Leveraging a strong background in small business development and math tutoring to decompose complex attack chains and translate technical risk into executive decision-making.
+* 🛡️ **Structured problem-solving:** As a math tutor, breaking complex concepts into solvable steps is second nature the exact same skill I use to decompose an attack chain or explain technical risk to non-technical stakeholders.
+---
 
   
 ## Technical Skills and Frameworks 🛡️
@@ -54,42 +54,42 @@ My technical approach, is based on my passion about building resilient systems, 
 ---
 ## 🛡️ Featured Portfolio Projects 
 
-### 🛡️ [Defensive Security Architecture & Policy Package (CPS 401)]([suspicious link removed])
+### 🛡️ [Defensive Security Architecture & Policy Package (CPS 401)]([link)
 * **Overview:** Designed an end-to-end enterprise defensive security package for a simulated critical infrastructure organization.
 * **Key Deliverables:** Conducted baseline risk assessments, implemented **Zero Trust Network Architecture**, mapped threat vectors to **MITRE ATT&CK**, authored skeleton Security Policies, established asset management controls, and crafted stakeholder security awareness materials.
 * **Tech & Frameworks:** NIST CSF, Zero Trust Principles, MITRE ATT&CK, Network Monitoring, Security Policy Design.
 
 ---
 
-### 🛡️ [Digital Forensics Breach Investigation (CPS 403)]([suspicious link removed])
+### 🛡️ [Digital Forensics Breach Investigation (CPS 403)]([link)
 * **Overview:** Executed a comprehensive simulated breach investigation following strict enterprise forensic standards.
 * **Key Deliverables:** Collected and analyzed digital evidence using enterprise tools (**Autopsy**), maintained cryptographic chain-of-custody documentation following **NIST SP 800-86**, performed log correlation, and delivered executive-level findings with remediation strategies.
 * **Tech & Frameworks:** Autopsy, NIST SP 800-86, Memory/Disk Forensics, Evidence Collection, Forensic Reporting.
 
 ---
 
-### 🛡️ [Offensive Security Penetration Test (CPS 402)]([suspicious link removed])
+### 🛡️ [Offensive Security Penetration Test (CPS 402)]([link)
 * **Overview:** Conducted a structured penetration test and vulnerability assessment against a target lab network.
 * **Key Deliverables:** Performed network reconnaissance with **Nmap**, identified web application vulnerabilities via **Burp Suite**, executed controlled exploitation with **Metasploit**, captured traffic with **Wireshark**, and authored a professional findings report with prioritized remediation guidance.
 * **Tech & Frameworks:** Nmap, Metasploit, Burp Suite, Wireshark, Vulnerability Assessment, Technical Reporting.
 
 ---
 
-### 🛡️ [Enterprise Information Assurance Plan (CPS 301)]([suspicious link removed])
+### 🛡️ [Enterprise Information Assurance Plan (CPS 301)]([link)
 * **Overview:** Authored a complete information assurance strategy for a mid-sized organization.
 * **Key Deliverables:** Conducted risk identification and asset valuation, mapped organizational security controls across the 5 core functions of the **NIST Cybersecurity Framework (NIST CSF)**, applied **NIST RMF** lifecycle stages, and created non-technical executive communication briefs.
 * **Tech & Frameworks:** NIST CSF, NIST RMF, NICE Framework, Enterprise Risk Management.
 
 ---
 
-### 🛡️ [Real-World Cyber Capstone Engagement (CORE 405 / CORE 480)]([suspicious link removed])
+### 🛡️ [Real-World Cyber Capstone Engagement (CORE 405 / CORE 480)]([link)
 * **Overview:** Culminating service-learning cybersecurity project delivered for a sponsoring Idaho public sector / non-profit organization.
 * **Key Deliverables:** Developed full project management plans (WBS, risk register, communication schedule in CORE 405), executed pro-bono security evaluations (risk assessments, vulnerability scans), held sponsor progress demos, and delivered an actionable security improvement roadmap.
 * **Tech & Frameworks:** Project Management, Vulnerability Scanning, Risk Assessment, Sponsor Demos, Compliance & Ethics.
 
 ---
 
-### 🛡️ [Cyber Systems Thinking Analysis (CORE 400)]([suspicious link removed])
+### 🛡️ [Cyber Systems Thinking Analysis (CORE 400)]([link)
 * **Overview:** Applied holistic systems-thinking frameworks to analyze cyber-physical resilience and non-obvious attack paths.
 * **Key Deliverables:** Mapped interconnectedness across human, procedural, and technical layers; analyzed system feedback loops and lateral failure modes; and designed a multi-layered resilience scheme.
 * **Tech & Frameworks:** Systems Thinking, Lateral Attack Surface Mapping, Resilience Engineering, Governance Analysis.
@@ -122,10 +122,10 @@ Delivered a pro-bono cybersecurity engagement for a sponsoring Idaho organizatio
 
 ## 🛡️ Portfolio Repository Structure
 
-For interviewers and recruiters reviewing my work, my main public repository [`cybersecurity-portfolio`]([suspicious link removed]) is structured as follows:
+For interviewers and recruiters reviewing my work, my main public repository [`cybersecurity-portfolio`]([link) is structured as follows:
 
 ```text
-cybersecurity-portfolio/
+cybersecurity-portfolio(link)/
 ├── README.md                      <-- Main landing page & overview
 ├── CPS-301-Information-Assurance/  <-- IA Plan, Risk Assessment & NIST CSF Mapping
 ├── CPS-401-Defensive-Security/     <-- Zero Trust Architecture & Policy Package
