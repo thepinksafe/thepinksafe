@@ -1,5 +1,12 @@
 <img width="1106" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/96d529db-ef90-468c-97c8-c43393c5bec5" />
 
+# Hi there, I'm Maria! 👋 🌸
+
+![Boise State CORe](https://www.boisestate.edu/online/bachelors-cyber-operations-and-resilience/))
+![Bilingual]([suspicious link removed])
+![Security Focus]([suspicious link removed])
+![LinkedIn]([suspicious link removed])
+
 # Hi there, I'm Maria!
 
 ## About Me 🌸
